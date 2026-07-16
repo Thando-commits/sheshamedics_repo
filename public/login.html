@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SheshaMedics - Log In</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app login-page">
+    <section class="hero">
+      <div class="hero-top">
+        <div class="brand-logo" aria-hidden="true">SM</div>
+        <div>
+          <p class="eyebrow">Spec-driven prototype</p>
+          <h1>Log In</h1>
+        </div>
+      </div>
+      <p>Local-testing login. Not a production authentication system.</p>
+    </section>
+
+    <form id="login-form">
+      <label>
+        Username
+        <input id="username" type="text" autocomplete="username" required />
+      </label>
+      <label>
+        Password
+        <input id="password" type="password" autocomplete="current-password" required />
+      </label>
+      <button type="submit">Log in</button>
+    </form>
+    <div id="login-error" class="explain-output hidden"></div>
+  </main>
+  <script>
+    const form = document.getElementById("login-form");
+    const errorBox = document.getElementById("login-error");
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      errorBox.classList.add("hidden");
+
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      try {
+        const response = await fetch("/api/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ username, password })
+        });
+        if (response.ok) {
+          location.href = "/index.html";
+          return;
+        }
+        const data = await response.json();
+        errorBox.textContent = data.error || "Login failed.";
+        errorBox.classList.remove("hidden");
+      } catch (error) {
+        errorBox.textContent = "Network error while logging in.";
+        errorBox.classList.remove("hidden");
+      }
+    });
+  </script>
+</body>
+</html>

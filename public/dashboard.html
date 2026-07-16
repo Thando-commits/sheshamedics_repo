@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SheshaMedics - Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div class="hero-top">
+        <div class="brand-logo" aria-hidden="true">SM</div>
+        <div>
+          <p class="eyebrow">Spec-driven prototype</p>
+          <h1>Dashboard</h1>
+        </div>
+      </div>
+      <p>Aggregate stock across stations, with near-expiry and low-stock flags (FR6).</p>
+    </section>
+    <nav>
+      <a href="index.html">Log Usage</a>
+      <a href="dashboard.html" aria-current="page">Dashboard</a>
+      <button type="button" id="logout-btn" class="nav-logout">Log out</button>
+    </nav>
+
+    <div class="tabs" role="tablist" aria-label="Dashboard views">
+      <button type="button" class="tab-btn" role="tab" id="tab-stock" aria-selected="true" aria-controls="panel-stock" data-tab="stock">Stock</button>
+      <button type="button" class="tab-btn" role="tab" id="tab-stats" aria-selected="false" aria-controls="panel-stats" data-tab="stats">Statistics</button>
+      <button type="button" class="tab-btn" role="tab" id="tab-chat" aria-selected="false" aria-controls="panel-chat" data-tab="chat">Advisor Chat</button>
+    </div>
+
+    <div class="tab-panels">
+      <div class="tab-panel is-active" id="panel-stock" role="tabpanel" aria-labelledby="tab-stock" data-panel="stock">
+        <table>
+          <thead>
+            <tr>
+              <th>Station</th>
+              <th>Item</th>
+              <th>Batch</th>
+              <th>Qty</th>
+              <th>Flags</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="stock-body"></tbody>
+        </table>
+      </div>
+
+      <div class="tab-panel" id="panel-stats" role="tabpanel" aria-labelledby="tab-stats" data-panel="stats" hidden>
+        <section class="stats">
+          <h2>Statistics</h2>
+          <p class="chat-hint">Case-type mix is a statistical pattern based on which commodities were used together — not a diagnosis, and not tied to any individual patient.</p>
+          <div class="stat-tiles" id="stat-tiles"></div>
+          <div class="chart-block">
+            <h3>Current stock by item</h3>
+            <svg id="stock-chart" class="bar-chart"></svg>
+          </div>
+          <div class="chart-block">
+            <h3>Case-type mix (this session)</h3>
+            <svg id="case-chart" class="bar-chart"></svg>
+          </div>
+          <div class="chart-block">
+            <h3>Cross-station usage anomalies (FR7)</h3>
+            <p class="chat-hint">A flag means the same item was used at 2+ stations within a short window - it names the pattern, not a cause.</p>
+            <div id="anomaly-list"></div>
+          </div>
+          <div class="stats-actions">
+            <button id="analyze-cases" type="button">Analyze case-mix trend</button>
+            <button id="download-pdf" type="button" class="secondary-btn">Download as PDF</button>
+          </div>
+          <div id="case-analysis-output" class="explain-output hidden"></div>
+        </section>
+      </div>
+
+      <div class="tab-panel" id="panel-chat" role="tabpanel" aria-labelledby="tab-chat" data-panel="chat" hidden>
+        <section class="chat wa-chat">
+          <div class="wa-header">
+            <img src="" alt="" class="wa-avatar" id="wa-header-avatar" />
+            <div class="wa-header-text">
+              <div class="wa-header-name">Advisor</div>
+              <div class="wa-header-status">Aggregate stock &amp; trend advisor</div>
+            </div>
+          </div>
+          <p class="chat-hint wa-hint">Ask about trends, stockout risk, or redistribution across stations. Advisory only, not a final decision - and it won't discuss patients or give medical advice.</p>
+          <div id="chat-log" class="wa-log"></div>
+          <form id="chat-form" class="wa-input-bar">
+            <input id="chat-message" type="text" placeholder="Type a message" aria-label="Message" required />
+            <button type="submit" class="wa-send-btn" aria-label="Send">➤</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+commodity_id,commodity_name,category,scope,controlled_substance,unit,base_station_id,base_station_name,par_level,quantity_on_hand,quantity_used_last_7_days,batch_lot_number,expiry_date,days_to_expiry,last_restock_date,status
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,6,,LOT-81482A,2026-12-28,166,,ok
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-02,Northgate Station,,6,,LOT-88907A,2027-04-26,285,,ok
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-03,Riverside Station,,2,,LOT-10851B,2027-06-26,346,,low
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-54118A,2027-04-23,282,,low
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-05,Westfield Station,,7,,LOT-80284A,2026-10-29,106,,ok
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-06,Harborview Station,,7,,LOT-57400E,2028-06-19,705,,ok
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,6,,LOT-59823C,2027-05-11,300,,ok
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,7,,LOT-97841C,2027-09-29,441,,ok
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-09,Southgate Station,,5,,LOT-59735C,2026-08-20,36,,low
+C001,Adenosine 6mg/2mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,3,,LOT-14207C,2026-11-11,119,,low
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,5,,LOT-44718B,2028-07-04,720,,low
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-02,Northgate Station,,7,,LOT-86484D,2028-05-05,660,,ok
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-03,Riverside Station,,1,,LOT-30033F,2026-11-02,110,,low
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-04,Eastside Station,,12,,LOT-88104D,2026-11-19,127,,ok
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-05,Westfield Station,,0,,LOT-94012C,2028-03-17,611,,low
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-06,Harborview Station,,5,,LOT-44522E,2026-07-14,-1,,low
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,6,,LOT-36071B,2028-06-30,716,,ok
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,3,,LOT-24662C,2027-08-12,393,,low
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-09,Southgate Station,,9,,LOT-21226F,2028-04-17,642,,ok
+C002,Amiodarone 150mg/3mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,3,,LOT-31643C,2028-01-14,548,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,3,,LOT-98039F,2027-07-31,381,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-02,Northgate Station,,5,,LOT-54313A,2027-05-26,315,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-03,Riverside Station,,5,,LOT-18834A,2026-08-31,47,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-27342F,2028-01-25,559,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-05,Westfield Station,,9,,LOT-22704F,2026-09-06,53,,ok
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-06,Harborview Station,,5,,LOT-17100F,2028-01-06,540,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,4,,LOT-34931E,2027-01-04,173,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,3,,LOT-19880D,2027-06-27,347,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-09,Southgate Station,,4,,LOT-73653D,2026-07-22,7,,low
+C003,Atropine Sulfate 1mg/10mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,2,,LOT-61173C,2026-07-02,-13,,low
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-01,Central Metro Station,,7,,LOT-17665E,2027-03-28,256,,ok
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-02,Northgate Station,,3,,LOT-86569D,2026-09-02,49,,low
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-03,Riverside Station,,1,,LOT-18907F,2026-09-09,56,,low
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-04,Eastside Station,,4,,LOT-87924A,2028-04-20,645,,low
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-05,Westfield Station,,3,,LOT-51180B,2027-06-09,329,,low
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-06,Harborview Station,,3,,LOT-51441A,2028-07-06,722,,low
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,6,,LOT-27361C,2027-04-21,280,,ok
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-08,Lakeside Station,,4,,LOT-81200F,2027-02-23,223,,low
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-09,Southgate Station,,3,,LOT-96951A,2028-04-04,629,,low
+C004,Calcium Chloride 10%,Medication,BLS,N,unit,BS-10,Millbrook Station,,8,,LOT-30374C,2027-01-02,171,,ok
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,4,,LOT-16658A,2028-01-28,562,,low
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-02,Northgate Station,,5,,LOT-27146F,2026-09-18,65,,low
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-03,Riverside Station,,5,,LOT-29536E,2026-08-21,37,,low
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-04,Eastside Station,,4,,LOT-57795A,2026-07-05,-10,,low
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-05,Westfield Station,,5,,LOT-63264E,2028-04-10,635,,low
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-06,Harborview Station,,3,,LOT-33206D,2027-02-28,228,,low
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,7,,LOT-24168D,2027-02-25,225,,ok
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,4,,LOT-39831B,2027-12-30,533,,low
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-09,Southgate Station,,5,,LOT-76768D,2027-06-27,347,,low
+C005,Dextrose 10% (D10W) 250mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-44237B,2027-01-11,180,,low
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-01,Central Metro Station,,0,,LOT-77033A,2027-08-02,383,,low
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-02,Northgate Station,,2,,LOT-10221E,2026-10-30,107,,low
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-03,Riverside Station,,6,,LOT-97062C,2026-08-09,25,,near_expiry
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-04,Eastside Station,,3,,LOT-97410D,2027-07-19,369,,low
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-05,Westfield Station,,3,,LOT-32810E,2027-10-08,450,,low
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-06,Harborview Station,,6,,LOT-37549D,2026-09-15,62,,ok
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,4,,LOT-32241F,2027-04-21,280,,low
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-08,Lakeside Station,,2,,LOT-39444B,2027-05-13,302,,low
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-09,Southgate Station,,4,,LOT-85454B,2027-11-13,486,,low
+C006,Dextrose 50% (D50W) 25g,Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-95990F,2027-10-29,471,,low
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,7,,LOT-83060B,2028-02-27,592,,ok
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-02,Northgate Station,,4,,LOT-83259E,2028-01-03,537,,low
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-03,Riverside Station,,3,,LOT-30861F,2028-03-29,623,,low
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-04,Eastside Station,,6,,LOT-46347E,2027-05-26,315,,ok
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-05,Westfield Station,,3,,LOT-80798A,2027-06-20,340,,low
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-06,Harborview Station,,4,,LOT-18418D,2027-02-18,218,,low
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,2,,LOT-86556F,2027-11-19,492,,low
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,5,,LOT-49139D,2026-09-21,68,,low
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-09,Southgate Station,,6,,LOT-73654A,2027-04-27,286,,ok
+C007,Diphenhydramine 50mg/mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,1,,LOT-26728E,2027-03-03,231,,low
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-01,Central Metro Station,,1,,LOT-70515B,2028-07-04,720,,low
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-02,Northgate Station,,7,,LOT-54236D,2027-04-19,278,,ok
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-03,Riverside Station,,7,,LOT-16826C,2026-10-04,81,,ok
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-04,Eastside Station,,16,,LOT-14067B,2026-07-03,-12,,near_expiry
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-05,Westfield Station,,8,,LOT-38569D,2027-01-10,179,,ok
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-06,Harborview Station,,9,,LOT-25012B,2028-05-28,683,,ok
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-07,Summit Ridge Station,,9,,LOT-92213B,2026-08-11,27,,near_expiry
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-08,Lakeside Station,,8,,LOT-84177A,2028-05-21,676,,ok
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-09,Southgate Station,,6,,LOT-23833D,2027-11-19,492,,ok
+C008,"Epinephrine 1:1,000 1mg/mL",Medication,BLS,N,unit,BS-10,Millbrook Station,,11,,LOT-78386F,2027-02-18,218,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-01,Central Metro Station,,7,,LOT-42177A,2028-05-13,668,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-02,Northgate Station,,14,,LOT-97580D,2028-01-03,537,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-03,Riverside Station,,6,,LOT-54608C,2027-09-13,425,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-04,Eastside Station,,11,,LOT-35042A,2026-09-25,72,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-05,Westfield Station,,8,,LOT-12260A,2028-01-30,564,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-06,Harborview Station,,11,,LOT-86225C,2027-05-22,311,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-07,Summit Ridge Station,,4,,LOT-42951B,2027-12-23,526,,low
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-08,Lakeside Station,,9,,LOT-34267B,2028-03-16,610,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-09,Southgate Station,,9,,LOT-57301B,2027-04-01,260,,ok
+C009,"Epinephrine 1:10,000 1mg/10mL",Medication,BLS,N,unit,BS-10,Millbrook Station,,12,,LOT-82529C,2026-10-31,108,,ok
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,4,,LOT-67733C,2027-07-03,353,,low
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-02,Northgate Station,,3,,LOT-18564D,2026-09-10,57,,low
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-03,Riverside Station,,2,,LOT-21164B,2028-04-13,638,,low
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-04,Eastside Station,,4,,LOT-39581E,2028-05-17,672,,low
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-05,Westfield Station,,1,,LOT-89905F,2028-04-19,644,,low
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-06,Harborview Station,,6,,LOT-32782E,2026-08-02,18,,near_expiry
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,4,,LOT-47056F,2026-10-18,95,,low
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,4,,LOT-91927E,2027-06-12,332,,low
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-09,Southgate Station,,2,,LOT-28643A,2027-02-14,214,,low
+C010,Etomidate 20mg/10mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,1,,LOT-67560A,2028-04-19,644,,low
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-01,Central Metro Station,,4,,LOT-66626F,2026-12-06,144,,low
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-02,Northgate Station,,6,,LOT-98381E,2026-12-17,155,,ok
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-03,Riverside Station,,6,,LOT-95394D,2027-03-13,241,,ok
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-04,Eastside Station,,6,,LOT-71605C,2028-01-31,565,,ok
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-05,Westfield Station,,4,,LOT-62488E,2028-02-04,569,,low
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-06,Harborview Station,,7,,LOT-62976E,2027-05-31,320,,ok
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-07,Summit Ridge Station,,6,,LOT-75338F,2028-02-27,592,,ok
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-08,Lakeside Station,,6,,LOT-47752D,2026-08-03,19,,near_expiry
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-09,Southgate Station,,8,,LOT-11792E,2027-02-24,224,,ok
+C011,Fentanyl Citrate 100mcg/2mL,Medication,ALS,Y,unit,BS-10,Millbrook Station,,4,,LOT-25396F,2027-01-09,178,,low
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-01,Central Metro Station,,5,,LOT-41946D,2028-01-22,556,,low
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-02,Northgate Station,,2,,LOT-27892A,2028-05-20,675,,low
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-03,Riverside Station,,4,,LOT-49132E,2026-09-17,64,,low
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-04,Eastside Station,,7,,LOT-73483C,2027-02-14,214,,ok
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-05,Westfield Station,,3,,LOT-41300E,2027-03-27,255,,low
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-06,Harborview Station,,6,,LOT-59968D,2027-08-06,387,,ok
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,7,,LOT-87356C,2027-01-22,191,,ok
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-08,Lakeside Station,,4,,LOT-28894D,2026-07-04,-11,,low
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-09,Southgate Station,,7,,LOT-95175A,2028-06-14,700,,ok
+C012,Glucagon 1mg,Medication,BLS,N,unit,BS-10,Millbrook Station,,1,,LOT-73956E,2028-06-17,703,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-01,Central Metro Station,,5,,LOT-22903F,2026-12-16,154,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-02,Northgate Station,,4,,LOT-16028C,2027-07-18,368,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-03,Riverside Station,,4,,LOT-99364B,2028-03-11,605,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-04,Eastside Station,,3,,LOT-41566D,2027-10-11,453,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-05,Westfield Station,,5,,LOT-70981C,2027-06-03,323,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-06,Harborview Station,,4,,LOT-87014C,2027-12-11,514,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-07,Summit Ridge Station,,3,,LOT-23979B,2027-10-13,455,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-08,Lakeside Station,,3,,LOT-48696A,2027-07-14,364,,low
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-09,Southgate Station,,6,,LOT-47512B,2028-05-27,682,,ok
+C013,Ketamine 500mg/5mL,Medication,ALS,Y,unit,BS-10,Millbrook Station,,4,,LOT-98835F,2027-03-28,256,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-01,Central Metro Station,,4,,LOT-50492D,2028-06-18,704,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-02,Northgate Station,,2,,LOT-48680C,2026-09-01,48,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-03,Riverside Station,,4,,LOT-31567C,2028-02-10,575,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-04,Eastside Station,,3,,LOT-19869B,2027-01-10,179,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-05,Westfield Station,,4,,LOT-61717A,2028-04-07,632,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-06,Harborview Station,,3,,LOT-98125C,2027-09-27,439,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-07,Summit Ridge Station,,1,,LOT-83584C,2026-10-10,87,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-08,Lakeside Station,,2,,LOT-49608F,2028-01-03,537,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-09,Southgate Station,,3,,LOT-80457B,2026-12-23,161,,low
+C014,Lidocaine 100mg/5mL (cardiac),Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-30253D,2028-03-21,615,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,2,,LOT-68287B,2027-09-29,441,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-02,Northgate Station,,1,,LOT-62184C,2028-07-06,722,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-03,Riverside Station,,4,,LOT-12799A,2028-06-30,716,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-82641B,2028-04-15,640,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-05,Westfield Station,,1,,LOT-28964B,2026-07-05,-10,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-06,Harborview Station,,2,,LOT-56955B,2026-07-24,9,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,4,,LOT-18330D,2027-11-20,493,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,4,,LOT-90623A,2028-02-12,577,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-09,Southgate Station,,4,,LOT-17972D,2028-07-04,720,,low
+C015,Magnesium Sulfate 2g/5mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,1,,LOT-20589C,2026-08-17,33,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-01,Central Metro Station,,4,,LOT-69469E,2028-05-18,673,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-02,Northgate Station,,4,,LOT-95316E,2027-01-10,179,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-03,Riverside Station,,4,,LOT-22463C,2027-12-23,526,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-04,Eastside Station,,3,,LOT-72163A,2027-02-18,218,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-05,Westfield Station,,5,,LOT-86869E,2027-01-26,195,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-06,Harborview Station,,4,,LOT-65435F,2027-09-12,424,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,5,,LOT-96079D,2028-02-16,581,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-08,Lakeside Station,,4,,LOT-46512E,2028-04-06,631,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-09,Southgate Station,,4,,LOT-45818F,2026-07-01,-14,,low
+C016,Methylprednisolone 125mg,Medication,BLS,N,unit,BS-10,Millbrook Station,,6,,LOT-84228F,2027-03-19,247,,ok
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-01,Central Metro Station,,5,,LOT-30631C,2027-11-18,491,,low
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-02,Northgate Station,,7,,LOT-90981A,2026-09-11,58,,ok
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-03,Riverside Station,,5,,LOT-77154A,2027-06-21,341,,low
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-04,Eastside Station,,4,,LOT-97442C,2028-05-14,669,,low
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-05,Westfield Station,,8,,LOT-43491C,2027-04-19,278,,ok
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-06,Harborview Station,,7,,LOT-59834E,2026-08-17,33,,ok
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-07,Summit Ridge Station,,5,,LOT-70260A,2026-10-28,105,,low
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-08,Lakeside Station,,3,,LOT-64747C,2027-11-03,476,,low
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-09,Southgate Station,,6,,LOT-23875B,2026-09-08,55,,ok
+C017,Midazolam 5mg/mL,Medication,ALS,Y,unit,BS-10,Millbrook Station,,6,,LOT-50668F,2026-12-04,142,,ok
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-01,Central Metro Station,,5,,LOT-55793C,2026-08-19,35,,low
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-02,Northgate Station,,8,,LOT-88957B,2026-07-26,11,,near_expiry
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-03,Riverside Station,,6,,LOT-68838F,2028-04-14,639,,ok
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-04,Eastside Station,,3,,LOT-67961F,2026-07-26,11,,low
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-05,Westfield Station,,5,,LOT-17456C,2027-12-31,534,,low
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-06,Harborview Station,,8,,LOT-70648E,2028-05-15,670,,ok
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-07,Summit Ridge Station,,2,,LOT-29773A,2028-05-26,681,,low
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-08,Lakeside Station,,5,,LOT-32617A,2026-12-10,148,,low
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-09,Southgate Station,,6,,LOT-60779D,2027-10-01,443,,ok
+C018,Morphine Sulfate 10mg/mL,Medication,ALS,Y,unit,BS-10,Millbrook Station,,9,,LOT-18639C,2028-06-22,708,,ok
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,12,,LOT-28537C,2026-12-07,145,,ok
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-02,Northgate Station,,11,,LOT-21104C,2028-05-16,671,,ok
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-03,Riverside Station,,4,,LOT-12389C,2027-11-22,495,,low
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-04,Eastside Station,,6,,LOT-28030B,2026-08-07,23,,near_expiry
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-05,Westfield Station,,13,,LOT-91006B,2027-08-25,406,,ok
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-06,Harborview Station,,11,,LOT-91885B,2027-03-19,247,,ok
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,8,,LOT-68841B,2028-06-01,687,,ok
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,7,,LOT-35430C,2028-01-08,542,,ok
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-09,Southgate Station,,6,,LOT-64874B,2027-10-11,453,,ok
+C019,Naloxone 0.4mg/mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-72991C,2026-09-10,57,,low
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-01,Central Metro Station,,3,,LOT-77286B,2027-02-26,226,,low
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-02,Northgate Station,,4,,LOT-13495D,2027-12-20,523,,low
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-03,Riverside Station,,6,,LOT-22987F,2026-07-03,-12,,near_expiry
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-71925F,2026-10-24,101,,low
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-05,Westfield Station,,5,,LOT-38266B,2026-07-01,-14,,low
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-06,Harborview Station,,2,,LOT-25970A,2027-07-07,357,,low
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,4,,LOT-12154F,2028-02-08,573,,low
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-08,Lakeside Station,,6,,LOT-10205E,2027-02-09,209,,ok
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-09,Southgate Station,,3,,LOT-78951E,2026-08-19,35,,low
+C020,Nitroglycerin 0.4mg SL,Medication,BLS,N,unit,BS-10,Millbrook Station,,6,,LOT-60709C,2026-07-01,-14,,near_expiry
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,4,,LOT-86271F,2026-09-01,48,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-02,Northgate Station,,4,,LOT-94252B,2028-03-27,621,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-03,Riverside Station,,5,,LOT-69988A,2026-09-06,53,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-04,Eastside Station,,2,,LOT-51365C,2027-04-07,266,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-05,Westfield Station,,0,,LOT-56789A,2026-07-19,4,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-06,Harborview Station,,4,,LOT-62431F,2027-09-26,438,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,0,,LOT-78062C,2028-02-06,571,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,5,,LOT-33652E,2028-05-23,678,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-09,Southgate Station,,4,,LOT-65851B,2027-12-15,518,,low
+C021,Norepinephrine 4mg/4mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,5,,LOT-56210E,2026-10-28,105,,low
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,8,,LOT-99051B,2028-02-22,587,,ok
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-02,Northgate Station,,6,,LOT-94562C,2026-07-19,4,,near_expiry
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-03,Riverside Station,,2,,LOT-58760D,2027-12-19,522,,low
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-04,Eastside Station,,10,,LOT-95139C,2027-09-25,437,,ok
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-05,Westfield Station,,6,,LOT-44116F,2026-09-13,60,,ok
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-06,Harborview Station,,7,,LOT-27790A,2028-01-30,564,,ok
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,1,,LOT-82089E,2027-09-05,417,,low
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,8,,LOT-57381E,2026-08-31,47,,ok
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-09,Southgate Station,,7,,LOT-58353D,2027-09-19,431,,ok
+C022,Ondansetron 4mg/2mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,13,,LOT-72739E,2027-07-28,378,,ok
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,3,,LOT-71057F,2026-08-06,22,,low
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-02,Northgate Station,,5,,LOT-33850B,2028-04-01,626,,low
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-03,Riverside Station,,1,,LOT-39552C,2026-08-05,21,,low
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-82199C,2027-04-04,263,,low
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-05,Westfield Station,,5,,LOT-96341E,2026-08-23,39,,low
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-06,Harborview Station,,5,,LOT-13718A,2026-07-11,-4,,low
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,6,,LOT-93753A,2028-04-22,647,,ok
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,5,,LOT-99783D,2027-07-21,371,,low
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-09,Southgate Station,,4,,LOT-54589E,2028-01-23,557,,low
+C023,Rocuronium 50mg/5mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,5,,LOT-27139C,2027-09-03,415,,low
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-01,Central Metro Station,,3,,LOT-22689A,2027-12-19,522,,low
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-02,Northgate Station,,4,,LOT-85718F,2027-02-25,225,,low
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-03,Riverside Station,,3,,LOT-21802D,2027-07-27,377,,low
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-04,Eastside Station,,7,,LOT-16624C,2028-05-04,659,,ok
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-05,Westfield Station,,1,,LOT-24089D,2026-07-16,1,,low
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-06,Harborview Station,,4,,LOT-62505A,2027-11-01,474,,low
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,3,,LOT-82070C,2028-02-13,578,,low
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-08,Lakeside Station,,4,,LOT-54444E,2026-12-23,161,,low
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-09,Southgate Station,,6,,LOT-27961F,2026-07-13,-2,,near_expiry
+C024,Sodium Bicarbonate 8.4% 50mEq,Medication,BLS,N,unit,BS-10,Millbrook Station,,3,,LOT-28321C,2028-05-27,682,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,5,,LOT-76809E,2027-08-25,406,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-02,Northgate Station,,3,,LOT-98317A,2026-10-02,79,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-03,Riverside Station,,6,,LOT-95929E,2028-01-13,547,,ok
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-04,Eastside Station,,4,,LOT-92447F,2026-08-23,39,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-05,Westfield Station,,2,,LOT-24404B,2028-04-23,648,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-06,Harborview Station,,2,,LOT-36724D,2027-02-17,217,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,2,,LOT-96799D,2027-04-15,274,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,4,,LOT-54869E,2027-12-29,532,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-09,Southgate Station,,2,,LOT-42311C,2026-08-25,41,,low
+C025,Succinylcholine 200mg/10mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,6,,LOT-74094C,2027-07-07,357,,ok
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,2,,LOT-59767D,2028-04-24,649,,low
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-02,Northgate Station,,4,,LOT-20358C,2027-07-06,356,,low
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-03,Riverside Station,,6,,LOT-83664F,2028-03-19,613,,ok
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-04,Eastside Station,,3,,LOT-16653F,2028-05-07,662,,low
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-05,Westfield Station,,5,,LOT-23178F,2027-08-19,400,,low
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-06,Harborview Station,,3,,LOT-72350D,2028-07-14,730,,low
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,2,,LOT-21725F,2026-11-14,122,,low
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,2,,LOT-33040A,2027-03-13,241,,low
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-09,Southgate Station,,6,,LOT-84443E,2026-07-10,-5,,near_expiry
+C026,Tranexamic Acid (TXA) 1g/10mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-74738B,2028-07-02,718,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,5,,LOT-34405A,2027-12-28,531,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-02,Northgate Station,,3,,LOT-93719D,2026-08-22,38,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-03,Riverside Station,,5,,LOT-42512A,2027-02-05,205,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-04,Eastside Station,,2,,LOT-49576E,2027-06-15,335,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-05,Westfield Station,,4,,LOT-30934D,2027-01-14,183,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-06,Harborview Station,,4,,LOT-48671C,2027-01-13,182,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,3,,LOT-81989D,2028-05-27,682,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,3,,LOT-88094A,2027-05-26,315,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-09,Southgate Station,,2,,LOT-36497E,2028-03-28,622,,low
+C027,Vasopressin 20 units/mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-99167B,2028-02-29,594,,low
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,4,,LOT-69873E,2027-01-28,197,,low
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-02,Northgate Station,,2,,LOT-61897C,2027-07-27,377,,low
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-03,Riverside Station,,5,,LOT-80931A,2027-09-02,414,,low
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-04,Eastside Station,,2,,LOT-27750F,2026-08-04,20,,low
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-05,Westfield Station,,6,,LOT-99486F,2027-10-06,448,,ok
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-06,Harborview Station,,4,,LOT-61518E,2027-03-16,244,,low
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,7,,LOT-59712B,2028-03-25,619,,ok
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,7,,LOT-24790A,2026-07-26,11,,near_expiry
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-09,Southgate Station,,5,,LOT-68515E,2026-12-27,165,,low
+C028,Verapamil 5mg/2mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,2,,LOT-40715E,2026-10-30,107,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,5,,LOT-88370F,2028-04-26,651,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-02,Northgate Station,,7,,LOT-78321B,2027-02-08,208,,ok
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-03,Riverside Station,,3,,LOT-16145C,2027-11-26,499,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-64568D,2028-03-05,599,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-05,Westfield Station,,5,,LOT-28920D,2027-05-03,292,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-06,Harborview Station,,5,,LOT-60910B,2028-04-07,632,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,4,,LOT-34966A,2028-03-16,610,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,5,,LOT-87015F,2026-09-10,57,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-09,Southgate Station,,3,,LOT-34906F,2026-09-30,77,,low
+C029,Diltiazem 25mg/5mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,3,,LOT-61987B,2028-05-25,680,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-01,Central Metro Station,,1,,LOT-75179D,2027-06-09,329,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-02,Northgate Station,,2,,LOT-64254A,2027-04-11,270,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-03,Riverside Station,,1,,LOT-64732C,2028-05-05,660,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-04,Eastside Station,,2,,LOT-42208D,2027-10-08,450,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-05,Westfield Station,,0,,LOT-70401B,2028-07-03,719,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-06,Harborview Station,,1,,LOT-81058F,2028-03-27,621,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,3,,LOT-92667B,2026-09-21,68,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-08,Lakeside Station,,2,,LOT-17923E,2028-02-14,579,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-09,Southgate Station,,1,,LOT-63914A,2026-09-21,68,,low
+C030,Hydroxocobalamin (Cyanokit) 5g,Medication,BLS,N,unit,BS-10,Millbrook Station,,1,,LOT-98346D,2026-07-09,-6,,low
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-01,Central Metro Station,,26,,LOT-43084C,2027-03-30,258,,ok
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-02,Northgate Station,,4,,LOT-41877F,2027-11-04,477,,low
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-03,Riverside Station,,22,,LOT-82443D,2027-11-04,477,,ok
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-04,Eastside Station,,32,,LOT-66873F,2026-08-30,46,,ok
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-05,Westfield Station,,22,,LOT-84289D,2027-04-19,278,,ok
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-06,Harborview Station,,10,,LOT-83860F,2027-06-29,349,,ok
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-07,Summit Ridge Station,,38,,LOT-62205A,2027-02-09,209,,ok
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-08,Lakeside Station,,24,,LOT-80852C,2027-10-18,460,,ok
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-09,Southgate Station,,10,,LOT-19963C,2026-12-24,162,,ok
+C031,Aspirin 325mg (chewable),Medication,BLS,N,unit,BS-10,Millbrook Station,,29,,LOT-45825D,2026-07-13,-2,,near_expiry
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-01,Central Metro Station,,5,,LOT-21232E,2028-05-06,661,,low
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-02,Northgate Station,,8,,LOT-93086B,2026-07-22,7,,near_expiry
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-03,Riverside Station,,8,,LOT-45358A,2027-12-14,517,,ok
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-77166D,2027-12-18,521,,low
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-05,Westfield Station,,9,,LOT-64238D,2026-07-11,-4,,near_expiry
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-06,Harborview Station,,9,,LOT-59903B,2026-08-22,38,,ok
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,10,,LOT-49289D,2027-12-04,507,,ok
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-08,Lakeside Station,,10,,LOT-90828B,2028-06-16,702,,ok
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-09,Southgate Station,,6,,LOT-53193D,2028-06-11,697,,ok
+C032,Albuterol 2.5mg/3mL Nebule,Medication,BLS,N,unit,BS-10,Millbrook Station,,8,,LOT-36326D,2027-08-09,390,,ok
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,4,,LOT-46739D,2027-05-21,310,,low
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-02,Northgate Station,,12,,LOT-82102A,2026-08-23,39,,ok
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-03,Riverside Station,,9,,LOT-63627F,2026-11-24,132,,ok
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-65460D,2027-05-31,320,,low
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-05,Westfield Station,,13,,LOT-64827E,2028-02-15,580,,ok
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-06,Harborview Station,,9,,LOT-56531B,2027-05-27,316,,ok
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,6,,LOT-39098E,2026-07-23,8,,near_expiry
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,5,,LOT-87147F,2028-01-02,536,,low
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-09,Southgate Station,,4,,LOT-21253A,2027-11-14,487,,low
+C033,Ipratropium Bromide 0.5mg/2.5mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,6,,LOT-78303D,2027-12-25,528,,ok
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-01,Central Metro Station,,2,,LOT-25084A,2026-10-30,107,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-02,Northgate Station,,2,,LOT-41970E,2027-03-02,230,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-03,Riverside Station,,2,,LOT-34430F,2027-11-03,476,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-04,Eastside Station,,2,,LOT-68926E,2028-06-04,690,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-05,Westfield Station,,2,,LOT-80371B,2026-11-18,126,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-06,Harborview Station,,2,,LOT-74157E,2027-01-09,178,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,3,,LOT-70012E,2027-01-09,178,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-08,Lakeside Station,,2,,LOT-98094B,2028-06-05,691,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-09,Southgate Station,,2,,LOT-64819E,2027-02-06,206,,low
+C034,Activated Charcoal 50g,Medication,BLS,N,unit,BS-10,Millbrook Station,,3,,LOT-80435F,2027-03-24,252,,low
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-01,Central Metro Station,,11,,LOT-51232D,2026-08-17,33,,ok
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-02,Northgate Station,,3,,LOT-60324E,2026-08-17,33,,low
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-03,Riverside Station,,3,,LOT-14044B,2026-08-17,33,,low
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-04,Eastside Station,,6,,LOT-69942E,2028-03-18,612,,ok
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-05,Westfield Station,,6,,LOT-58085E,2028-03-24,618,,ok
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-06,Harborview Station,,2,,LOT-95678B,2026-12-28,166,,low
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,3,,LOT-25386B,2026-12-13,151,,low
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-08,Lakeside Station,,15,,LOT-31755E,2028-05-31,686,,ok
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-09,Southgate Station,,7,,LOT-32069C,2027-06-29,349,,ok
+C035,Oral Glucose Gel 15g,Medication,BLS,N,unit,BS-10,Millbrook Station,,7,,LOT-99037A,2028-02-23,588,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,17,,LOT-27392B,2027-01-22,191,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-02,Northgate Station,,18,,LOT-85684F,2027-10-22,464,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-03,Riverside Station,,11,,LOT-58374D,2028-02-24,589,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-04,Eastside Station,,17,,LOT-70089F,2026-12-19,157,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-05,Westfield Station,,10,,LOT-74843C,2027-11-28,501,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-06,Harborview Station,,8,,LOT-73614C,2026-08-21,37,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,18,,LOT-30707D,2027-01-20,189,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,7,,LOT-49566B,2027-01-28,197,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-09,Southgate Station,,19,,LOT-95054B,2026-12-08,146,,ok
+C036,Normal Saline 0.9% 1000mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,5,,LOT-21953F,2027-05-12,301,,low
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-01,Central Metro Station,,10,,LOT-55032A,2026-07-08,-7,,near_expiry
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-02,Northgate Station,,9,,LOT-21708F,2026-11-26,134,,ok
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-03,Riverside Station,,9,,LOT-98753B,2027-01-29,198,,ok
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-04,Eastside Station,,7,,LOT-56030F,2026-08-25,41,,ok
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-05,Westfield Station,,9,,LOT-23168B,2026-09-10,57,,ok
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-06,Harborview Station,,13,,LOT-28327B,2027-11-28,501,,ok
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,8,,LOT-96298C,2026-10-12,89,,ok
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-08,Lakeside Station,,9,,LOT-17152B,2027-10-21,463,,ok
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-09,Southgate Station,,6,,LOT-51480B,2026-09-27,74,,ok
+C037,Lactated Ringer's 1000mL,Medication,BLS,N,unit,BS-10,Millbrook Station,,8,,LOT-71736A,2028-03-27,621,,ok
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-01,Central Metro Station,,23,,LOT-62163E,2026-11-15,123,,ok
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-02,Northgate Station,,20,,LOT-80328E,2026-08-13,29,,near_expiry
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-03,Riverside Station,,15,,LOT-61213E,2027-02-21,221,,ok
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-04,Eastside Station,,16,,LOT-41278A,2027-12-06,509,,ok
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-05,Westfield Station,,21,,LOT-27984F,2026-08-05,21,,near_expiry
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-06,Harborview Station,,38,,LOT-43980B,2028-03-03,597,,ok
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,11,,LOT-18371C,2027-11-28,501,,ok
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-08,Lakeside Station,,30,,LOT-17266D,2027-12-25,528,,ok
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-09,Southgate Station,,23,,LOT-25117B,2028-04-24,649,,ok
+C038,IV Catheter 18G,Medication,BLS,N,unit,BS-10,Millbrook Station,,16,,LOT-71835C,2026-09-27,74,,ok
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-01,Central Metro Station,,17,,LOT-51934C,2027-08-10,391,,ok
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-02,Northgate Station,,23,,LOT-16903B,2028-02-11,576,,ok
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-03,Riverside Station,,22,,LOT-50723C,2028-01-04,538,,ok
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-04,Eastside Station,,29,,LOT-83899C,2027-09-27,439,,ok
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-05,Westfield Station,,20,,LOT-81638B,2027-04-03,262,,ok
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-06,Harborview Station,,14,,LOT-93354F,2027-05-11,300,,ok
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,34,,LOT-79443B,2026-09-09,56,,ok
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-08,Lakeside Station,,6,,LOT-40339E,2026-07-26,11,,near_expiry
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-09,Southgate Station,,5,,LOT-61688A,2027-01-29,198,,low
+C039,IV Catheter 20G,Medication,BLS,N,unit,BS-10,Millbrook Station,,29,,LOT-44208C,2027-01-26,195,,ok
+C040,IV Administration Set,Medication,BLS,N,unit,BS-01,Central Metro Station,,20,,LOT-36569B,2026-08-03,19,,near_expiry
+C040,IV Administration Set,Medication,BLS,N,unit,BS-02,Northgate Station,,12,,LOT-63282A,2027-12-19,522,,ok
+C040,IV Administration Set,Medication,BLS,N,unit,BS-03,Riverside Station,,0,,LOT-21851B,2027-06-13,333,,low
+C040,IV Administration Set,Medication,BLS,N,unit,BS-04,Eastside Station,,12,,LOT-42534C,2026-07-30,15,,near_expiry
+C040,IV Administration Set,Medication,BLS,N,unit,BS-05,Westfield Station,,13,,LOT-82869F,2027-11-03,476,,ok
+C040,IV Administration Set,Medication,BLS,N,unit,BS-06,Harborview Station,,16,,LOT-18083B,2026-07-23,8,,near_expiry
+C040,IV Administration Set,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,23,,LOT-19828A,2028-05-07,662,,ok
+C040,IV Administration Set,Medication,BLS,N,unit,BS-08,Lakeside Station,,23,,LOT-53456A,2026-09-06,53,,ok
+C040,IV Administration Set,Medication,BLS,N,unit,BS-09,Southgate Station,,21,,LOT-60165F,2027-10-24,466,,ok
+C040,IV Administration Set,Medication,BLS,N,unit,BS-10,Millbrook Station,,17,,LOT-68459B,2027-03-25,253,,ok
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-01,Central Metro Station,,15,,LOT-72787A,2027-11-10,483,,ok
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-02,Northgate Station,,11,,LOT-78919B,2026-07-25,10,,near_expiry
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-03,Riverside Station,,5,,LOT-55093E,2028-03-25,619,,low
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-88265B,2026-07-13,-2,,low
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-05,Westfield Station,,17,,LOT-40508B,2027-09-16,428,,ok
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-06,Harborview Station,,11,,LOT-17328B,2028-03-14,608,,ok
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,0,,LOT-57026E,2027-05-15,304,,low
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-08,Lakeside Station,,5,,LOT-34672D,2026-08-22,38,,low
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-09,Southgate Station,,8,,LOT-79002D,2028-05-23,678,,ok
+C041,Trauma Dressing 5x9in,Medication,BLS,N,unit,BS-10,Millbrook Station,,9,,LOT-33260C,2027-01-26,195,,ok
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-01,Central Metro Station,,7,,LOT-96787D,2027-10-02,444,,ok
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-02,Northgate Station,,6,,LOT-67261F,2027-02-01,201,,ok
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-03,Riverside Station,,9,,LOT-59595C,2028-05-10,665,,ok
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-04,Eastside Station,,5,,LOT-85082D,2026-09-16,63,,low
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-05,Westfield Station,,8,,LOT-84127A,2028-06-02,688,,ok
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-06,Harborview Station,,3,,LOT-51879B,2026-12-03,141,,low
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-07,Summit Ridge Station,,2,,LOT-18885C,2027-04-17,276,,low
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-08,Lakeside Station,,1,,LOT-65004B,2027-10-15,457,,low
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-09,Southgate Station,,8,,LOT-85766F,2028-01-18,552,,ok
+C042,Combat Application Tourniquet (CAT),Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-51774C,2026-10-19,96,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-01,Central Metro Station,,5,,LOT-22203C,2026-11-30,138,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-02,Northgate Station,,4,,LOT-95673B,2026-10-16,93,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-03,Riverside Station,,3,,LOT-82628F,2027-03-28,256,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-04,Eastside Station,,3,,LOT-22571A,2027-06-30,350,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-05,Westfield Station,,2,,LOT-48607F,2026-09-18,65,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-06,Harborview Station,,5,,LOT-32391F,2026-07-16,1,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-07,Summit Ridge Station,,4,,LOT-44734A,2028-01-28,562,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-08,Lakeside Station,,5,,LOT-58418B,2027-09-29,441,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-09,Southgate Station,,3,,LOT-29808F,2027-06-17,337,,low
+C043,Cervical Collar (Adult),Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-64262E,2027-09-02,414,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-01,Central Metro Station,,4,,LOT-40886D,2028-01-14,548,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-02,Northgate Station,,5,,LOT-77740E,2026-10-20,97,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-03,Riverside Station,,3,,LOT-26539A,2027-04-19,278,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-04,Eastside Station,,2,,LOT-87994C,2026-07-29,14,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-05,Westfield Station,,3,,LOT-46202E,2027-10-26,468,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-06,Harborview Station,,6,,LOT-84264E,2026-07-24,9,,near_expiry
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-07,Summit Ridge Station,,0,,LOT-55071D,2027-07-04,354,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-08,Lakeside Station,,2,,LOT-32570C,2028-05-30,685,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-09,Southgate Station,,2,,LOT-53449F,2027-10-25,467,,low
+C044,Defibrillator Pads (Adult),Medication,BLS,N,unit,BS-10,Millbrook Station,,5,,LOT-12651C,2027-06-17,337,,low
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-01,Central Metro Station,,5,,LOT-68079C,2026-09-10,57,,low
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-02,Northgate Station,,3,,LOT-63368F,2027-12-11,514,,low
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-03,Riverside Station,,2,,LOT-62872B,2027-07-30,380,,low
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-04,Eastside Station,,4,,LOT-36309A,2027-03-31,259,,low
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-05,Westfield Station,,4,,LOT-93284A,2028-01-03,537,,low
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-06,Harborview Station,,6,,LOT-33276D,2028-01-28,562,,ok
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,3,,LOT-31352E,2026-10-13,90,,low
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-08,Lakeside Station,,3,,LOT-63674E,2027-04-14,273,,low
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-09,Southgate Station,,7,,LOT-88792A,2027-01-28,197,,ok
+C045,Oxygen Cylinder D-size,Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-59345C,2028-07-04,720,,low
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-01,Central Metro Station,,11,,LOT-96816C,2026-07-13,-2,,near_expiry
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-02,Northgate Station,,16,,LOT-46239F,2026-11-19,127,,ok
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-03,Riverside Station,,13,,LOT-88647D,2027-05-19,308,,ok
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-04,Eastside Station,,19,,LOT-48745C,2026-10-11,88,,ok
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-05,Westfield Station,,20,,LOT-93665D,2027-04-30,289,,ok
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-06,Harborview Station,,12,,LOT-83170B,2027-03-08,236,,ok
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,13,,LOT-39131C,2027-08-24,405,,ok
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-08,Lakeside Station,,22,,LOT-86751C,2027-08-20,401,,ok
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-09,Southgate Station,,12,,LOT-99220D,2027-04-02,261,,ok
+C046,Nasal Cannula,Medication,BLS,N,unit,BS-10,Millbrook Station,,16,,LOT-36253C,2026-09-10,57,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-01,Central Metro Station,,6,,LOT-73908C,2027-03-18,246,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-02,Northgate Station,,13,,LOT-45851B,2026-07-11,-4,,near_expiry
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-03,Riverside Station,,10,,LOT-66283D,2028-06-05,691,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-04,Eastside Station,,8,,LOT-58903A,2026-10-23,100,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-05,Westfield Station,,15,,LOT-42613B,2026-09-19,66,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-06,Harborview Station,,6,,LOT-87158C,2026-12-29,167,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,14,,LOT-54280D,2028-02-29,594,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-08,Lakeside Station,,16,,LOT-34697B,2028-01-29,563,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-09,Southgate Station,,18,,LOT-12872E,2027-01-27,196,,ok
+C047,Non-Rebreather Mask,Medication,BLS,N,unit,BS-10,Millbrook Station,,7,,LOT-59177F,2028-07-12,728,,ok
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-01,Central Metro Station,,6,,LOT-12587A,2027-01-03,172,,ok
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-02,Northgate Station,,9,,LOT-72180F,2027-01-19,188,,ok
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-03,Riverside Station,,8,,LOT-45386E,2026-12-27,165,,ok
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-04,Eastside Station,,9,,LOT-24943A,2026-08-18,34,,ok
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-05,Westfield Station,,3,,LOT-15164E,2027-11-08,481,,low
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-06,Harborview Station,,6,,LOT-98032A,2026-07-16,1,,near_expiry
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,10,,LOT-23276C,2026-09-04,51,,ok
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-08,Lakeside Station,,3,,LOT-32898A,2026-08-02,18,,low
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-09,Southgate Station,,7,,LOT-28139F,2026-07-04,-11,,near_expiry
+C048,Supraglottic Airway (i-gel) Size 4,Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-45167F,2027-12-07,510,,low
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-01,Central Metro Station,,10,,LOT-60556F,2027-12-26,529,,ok
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-02,Northgate Station,,8,,LOT-17686B,2027-01-28,197,,ok
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-03,Riverside Station,,10,,LOT-57002E,2028-06-01,687,,ok
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-04,Eastside Station,,9,,LOT-63907D,2026-08-16,32,,ok
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-05,Westfield Station,,8,,LOT-91033A,2027-08-27,408,,ok
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-06,Harborview Station,,7,,LOT-94070D,2027-09-04,416,,ok
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,9,,LOT-31679A,2028-01-08,542,,ok
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-08,Lakeside Station,,10,,LOT-39190E,2026-08-07,23,,near_expiry
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-09,Southgate Station,,4,,LOT-75333D,2028-04-23,648,,low
+C049,Endotracheal Tube 7.5mm,Medication,BLS,N,unit,BS-10,Millbrook Station,,4,,LOT-62879D,2026-07-16,1,,low
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-01,Central Metro Station,,37,,LOT-95799F,2028-02-17,582,,ok
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-02,Northgate Station,,28,,LOT-69566C,2026-11-09,117,,ok
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-03,Riverside Station,,12,,LOT-96364B,2026-08-31,47,,ok
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-04,Eastside Station,,20,,LOT-48270E,2028-06-24,710,,ok
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-05,Westfield Station,,10,,LOT-90065B,2026-07-25,10,,near_expiry
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-06,Harborview Station,,23,,LOT-34979F,2027-12-27,530,,ok
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-07,Summit Ridge Station,,16,,LOT-87242E,2027-12-20,523,,ok
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-08,Lakeside Station,,39,,LOT-66729E,2026-11-03,111,,ok
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-09,Southgate Station,,13,,LOT-96182E,2026-09-01,48,,ok
+C050,Sterile Gauze 4x4in,Medication,BLS,N,unit,BS-10,Millbrook Station,,26,,LOT-42537C,2028-05-30,685,,ok
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-01,Central Metro Station,,7,,LOT-77147C,2027-11-11,484,,ok
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-02,Northgate Station,,12,,LOT-36330B,2028-04-03,628,,ok
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-03,Riverside Station,,8,,LOT-33306E,2028-07-11,727,,ok
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-04,Eastside Station,,8,,LOT-83699D,2027-01-11,180,,ok
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-05,Westfield Station,,2,,LOT-78515A,2027-11-21,494,,low
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-06,Harborview Station,,5,,LOT-31094C,2026-07-20,5,,low
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-07,Summit Ridge Station,,9,,LOT-69322A,2026-07-10,-5,,near_expiry
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-08,Lakeside Station,,8,,LOT-41142E,2028-07-08,724,,ok
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-09,Southgate Station,,12,,LOT-99803C,2027-10-10,452,,ok
+C051,Nitrile Exam Gloves (box),Medication,BLS,N,unit,BS-10,Millbrook Station,,3,,LOT-68073B,2027-05-30,319,,low
