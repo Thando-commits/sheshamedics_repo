@@ -22,6 +22,12 @@ Paramedics logging usage, base-station stock officers, and national logistics co
 - Local-testing-only login gate in front of the whole app (single hardcoded credential pair, session cookie)
 - "Download as PDF" export of the Statistics tab (stock, stats, anomalies, and the AI case-mix analysis if you've run it)
 - WhatsApp-style chat UI on the Advisor Chat tab: header bar with avatar, left/right message bubbles with timestamps, bottom input bar
+- Branded masthead and logo across every page, cropped from the SheshaMedics brand collage (`design-source/`), plus an African EMT-styled advisor avatar in the chat (FR14 supporting branding, not a functional requirement itself)
+- Supply-chain KPI tiles: order fill rate (successful vs. attempted log-usage transactions this session) and a count of items meeting an 80% station-availability target (FR14)
+- Per-item availability list against the 80% target, and a per-item utilization/burn-rate list for the session (FR14)
+- Stock-level heat map across every commodity × station combination, colour-coded stockout (red) / low (amber) / healthy (green) (FR14)
+- Top-consuming stations ranking for the session (FR14)
+- Service-line breakdown of stock into BAA / ILS / ALS / ECP tiers — a rule-based approximation of WHO-aligned EMS scope-of-practice levels (FR14; see Safety and Limitations)
 
 Not yet built: real offline queue/sync, barcode/QR scan hardware, SMS fallback alerting (`TASKS.md` Day 3 — see `TESTS.md`), and the drug-lookup AI insight feature (no drugs spreadsheet has been added to the project yet).
 
@@ -65,7 +71,8 @@ Copy `.env.example` to `.env` and fill in a Gemini key to get real Gemini respon
 3. Log a controlled substance (Fentanyl, Ketamine, Midazolam, or Morphine Sulfate) with only one confirming name - it is rejected; add a second, different name and it succeeds.
 4. Open the dashboard - several stations show near-expiry, low-stock, or overstock conditions out of the box. Click "Explain" on a flagged row to see the AI advisory (or offline fallback).
 5. On the Statistics tab, click "Download as PDF" for a formatted export of the current stock/stats/anomalies (and the AI analysis, if you ran it first).
-6. On the Advisor Chat tab, ask a question - it renders as WhatsApp-style bubbles with a placeholder avatar (`public/images/bot-avatar.jpg` - swap this file, or change `BOT_AVATAR_SRC` in `dashboard.js`, to use a real image).
+6. On the Advisor Chat tab, ask a question - it renders as WhatsApp-style bubbles with the advisor avatar (`public/images/bot-avatar.jpg` - swap this file, or change `BOT_AVATAR_SRC` in `dashboard.js`, to use a different image). An in-scope stock/trend question gets a direct answer with no disclaimer; asking it something out of scope (patient identity, clinical advice, a clinical outcome) is the only time it flags the question and explains why.
+7. On the Statistics tab, scroll past the case-mix chart to see the new supply-chain KPIs — order fill rate, the 80%-target availability list, burn rate, the stockout/healthy heat map, top-consuming stations, and the BAA/ILS/ALS/ECP service-line breakdown.
 
 ## Safety and Limitations
 
@@ -75,6 +82,9 @@ Copy `.env.example` to `.env` and fill in a Gemini key to get real Gemini respon
 - Stock is in-memory and resets on server restart; there is no real offline-first sync yet.
 - The AI explanation is advisory text only; no redistribution, reorder, or dispatch action is ever taken automatically.
 - Not a medical device and not clinical guidance.
+- The BAA/ILS/ALS/ECP service-line classification is a static, rule-based lookup by item name approximating WHO-aligned scope-of-practice tiers - a demo approximation, not a clinical-governance-reviewed formulary mapping. Verify against the real formulary before relying on it beyond this prototype.
+- The 80% availability target, item burn rate, order fill rate, and top-consuming-stations ranking are all computed from this prototype's seed data and in-memory session usage only - not a real par-level or historical demand dataset - and reset on server restart along with the rest of the in-memory store.
+- The Advisor Chat avatar and dashboard masthead are AI-generated stock-style imagery, not photographs of real identifiable people.
 
 ## Files
 
@@ -83,3 +93,4 @@ Copy `.env.example` to `.env` and fill in a Gemini key to get real Gemini respon
 - `TASKS.md`
 - `TESTS.md`
 - `data/ems_commodity_stock_test_data.csv` - seed data (10 stations x 51 commodities), loaded at server startup
+- `design-source/` - raw brand collage image the masthead, logo, and avatar were cropped from (not served by the app)

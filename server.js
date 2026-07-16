@@ -19,7 +19,7 @@ app.use(session({
   cookie: { httpOnly: true, maxAge: 1000 * 60 * 60 * 8 }
 }));
 
-const PUBLIC_PATHS = new Set(["/login.html", "/api/login", "/styles.css"]);
+const PUBLIC_PATHS = new Set(["/login.html", "/api/login", "/styles.css", "/images/logo.png", "/images/masthead.jpg"]);
 
 app.get("/", (req, res) => {
   res.redirect(req.session.authenticated ? "/index.html" : "/login.html");
@@ -103,6 +103,156 @@ let stock = loadStockFromCsv();
 }
 
 const transactions = [];
+
+// Rule-based service-line classification, approximating WHO-aligned EMS
+// scope-of-practice tiers (Basic Ambulance Assistance / Intermediate Life
+// Support / Advanced Life Support / Emergency Care Practitioner). This is a
+// static, auditable lookup - not a clinical governance sign-off - and should
+// be reviewed against the real formulary before use beyond this prototype.
+const SERVICE_LINE_MAP = {
+  "Aspirin 325mg (chewable)": "BAA",
+  "Cervical Collar (Adult)": "BAA",
+  "Combat Application Tourniquet (CAT)": "BAA",
+  "Nasal Cannula": "BAA",
+  "Nitrile Exam Gloves (box)": "BAA",
+  "Non-Rebreather Mask": "BAA",
+  "Oral Glucose Gel 15g": "BAA",
+  "Oxygen Cylinder D-size": "BAA",
+  "Sterile Gauze 4x4in": "BAA",
+  "Trauma Dressing 5x9in": "BAA",
+  "Defibrillator Pads (Adult)": "BAA",
+
+  "Activated Charcoal 50g": "ILS",
+  "IV Administration Set": "ILS",
+  "IV Catheter 18G": "ILS",
+  "IV Catheter 20G": "ILS",
+  "Normal Saline 0.9% 1000mL": "ILS",
+  "Lactated Ringer's 1000mL": "ILS",
+  "Dextrose 10% (D10W) 250mL": "ILS",
+  "Diphenhydramine 50mg/mL": "ILS",
+  "Ipratropium Bromide 0.5mg/2.5mL": "ILS",
+  "Albuterol 2.5mg/3mL Nebule": "ILS",
+  "Naloxone 0.4mg/mL": "ILS",
+  "Nitroglycerin 0.4mg SL": "ILS",
+  "Glucagon 1mg": "ILS",
+
+  "Adenosine 6mg/2mL": "ALS",
+  "Amiodarone 150mg/3mL": "ALS",
+  "Atropine Sulfate 1mg/10mL": "ALS",
+  "Calcium Chloride 10%": "ALS",
+  "Dextrose 50% (D50W) 25g": "ALS",
+  "Diltiazem 25mg/5mL": "ALS",
+  "Endotracheal Tube 7.5mm": "ALS",
+  "Epinephrine 1:1,000 1mg/mL": "ALS",
+  "Epinephrine 1:10,000 1mg/10mL": "ALS",
+  "Lidocaine 100mg/5mL (cardiac)": "ALS",
+  "Magnesium Sulfate 2g/5mL": "ALS",
+  "Methylprednisolone 125mg": "ALS",
+  "Midazolam 5mg/mL": "ALS",
+  "Morphine Sulfate 10mg/mL": "ALS",
+  "Norepinephrine 4mg/4mL": "ALS",
+  "Ondansetron 4mg/2mL": "ALS",
+  "Sodium Bicarbonate 8.4% 50mEq": "ALS",
+  "Supraglottic Airway (i-gel) Size 4": "ALS",
+  "Tranexamic Acid (TXA) 1g/10mL": "ALS",
+  "Vasopressin 20 units/mL": "ALS",
+  "Verapamil 5mg/2mL": "ALS",
+  "Hydroxocobalamin (Cyanokit) 5g": "ALS",
+
+  "Etomidate 20mg/10mL": "ECP",
+  "Fentanyl Citrate 100mcg/2mL": "ECP",
+  "Ketamine 500mg/5mL": "ECP",
+  "Rocuronium 50mg/5mL": "ECP",
+  "Succinylcholine 200mg/10mL": "ECP"
+};
+
+const SERVICE_LINE_LABELS = {
+  BAA: "Basic Ambulance Assistance",
+  ILS: "Intermediate Life Support",
+  ALS: "Advanced Life Support",
+  ECP: "Emergency Care Practitioner"
+};
+
+function serviceLineFor(itemName) {
+  return SERVICE_LINE_MAP[itemName] || "Unclassified";
+}
+
+// Order fill rate: tracks log-usage attempts that failed specifically
+// because requested stock wasn't available, versus ones that succeeded.
+// Attempts rejected for other reasons (validation, patient-data guard,
+// controlled-substance sign-off) aren't demand-vs-supply events, so they
+// don't count toward this KPI.
+const fillRateCounter = { attempted: 0, fulfilled: 0 };
+
+const AVAILABILITY_TARGET_PCT = 80;
+
+function computeSupplyMetrics() {
+  const stations = [...new Set(stock.map((s) => s.station))];
+  const totalStations = stations.length;
+
+  const byItem = new Map();
+  stock.forEach((s) => {
+    if (!byItem.has(s.itemName)) byItem.set(s.itemName, []);
+    byItem.get(s.itemName).push(s);
+  });
+
+  const itemAvailability = [...byItem.entries()].map(([itemName, batches]) => {
+    const stationsWithStock = new Set(batches.filter((b) => b.quantity > 0).map((b) => b.station)).size;
+    const availabilityPct = totalStations ? Math.round((stationsWithStock / totalStations) * 100) : 0;
+    return {
+      itemName,
+      serviceLine: serviceLineFor(itemName),
+      stationsWithStock,
+      totalStations,
+      availabilityPct,
+      meetsTarget: availabilityPct >= AVAILABILITY_TARGET_PCT
+    };
+  }).sort((a, b) => a.availabilityPct - b.availabilityPct);
+
+  const usedByItem = {};
+  transactions.forEach((t) => {
+    usedByItem[t.itemName] = (usedByItem[t.itemName] || 0) + t.quantity;
+  });
+  const burnRate = Object.entries(usedByItem).map(([itemName, used]) => {
+    const remaining = (byItem.get(itemName) || []).reduce((sum, b) => sum + b.quantity, 0);
+    const startingStock = used + remaining;
+    const burnRatePct = startingStock ? Math.round((used / startingStock) * 100) : 0;
+    return { itemName, used, remaining, burnRatePct };
+  }).sort((a, b) => b.burnRatePct - a.burnRatePct);
+
+  const usedByStation = {};
+  transactions.forEach((t) => {
+    usedByStation[t.station] = (usedByStation[t.station] || 0) + t.quantity;
+  });
+  const topConsumingStations = Object.entries(usedByStation)
+    .map(([station, totalQuantity]) => ({ station, totalQuantity }))
+    .sort((a, b) => b.totalQuantity - a.totalQuantity);
+
+  const serviceLineBreakdown = {};
+  Object.keys(SERVICE_LINE_LABELS).forEach((line) => {
+    serviceLineBreakdown[line] = { label: SERVICE_LINE_LABELS[line], itemCount: 0, totalStock: 0 };
+  });
+  byItem.forEach((batches, itemName) => {
+    const line = serviceLineFor(itemName);
+    if (!serviceLineBreakdown[line]) serviceLineBreakdown[line] = { label: "Unclassified", itemCount: 0, totalStock: 0 };
+    serviceLineBreakdown[line].itemCount += 1;
+    serviceLineBreakdown[line].totalStock += batches.reduce((sum, b) => sum + b.quantity, 0);
+  });
+
+  const orderFillRatePct = fillRateCounter.attempted
+    ? Math.round((fillRateCounter.fulfilled / fillRateCounter.attempted) * 100)
+    : null;
+
+  return {
+    orderFillRatePct,
+    fillRateSampleSize: fillRateCounter.attempted,
+    availabilityTargetPct: AVAILABILITY_TARGET_PCT,
+    itemAvailability,
+    burnRate,
+    topConsumingStations,
+    serviceLineBreakdown
+  };
+}
 
 // Known-bad keywords for the patient-data guard (FR9, AC8). This is a
 // keyword check only, not real PII detection - see README limitations.
@@ -237,6 +387,10 @@ app.get("/api/anomalies", (req, res) => {
   res.json({ anomalies: computeCrossStationAnomalies(), windowMinutes: ANOMALY_WINDOW_MINUTES });
 });
 
+app.get("/api/supply-metrics", (req, res) => {
+  res.json(computeSupplyMetrics());
+});
+
 app.get("/api/items", (req, res) => {
   const items = [...ITEM_META.entries()]
     .map(([itemName, meta]) => ({ itemName, controlledSubstance: meta.controlledSubstance }))
@@ -344,14 +498,18 @@ app.post("/api/log-usage", (req, res) => {
     .sort((a, b) => new Date(a.expiry) - new Date(b.expiry));
 
   if (candidates.length === 0) {
+    fillRateCounter.attempted += 1;
     return res.status(400).json({ error: `No stock found for ${itemName} at ${station}.` });
   }
 
   const batch = candidates[0];
   if (batch.quantity < quantity) {
+    fillRateCounter.attempted += 1;
     return res.status(400).json({ error: `Only ${batch.quantity} units of batch ${batch.batch} remain.` });
   }
 
+  fillRateCounter.attempted += 1;
+  fillRateCounter.fulfilled += 1;
   batch.quantity -= quantity;
 
   const transaction = {
@@ -437,7 +595,7 @@ app.post("/api/chat", async (req, res) => {
     const model = genAI.getGenerativeModel({ model: modelName });
 
     const result = await model.generateContent([
-      "You are SheshaMedics Advisor, a cautious EMS logistics prototype. You only see the aggregate stock and usage-trend summary provided below - never raw controlled-substance chain-of-custody records or patient data. Analyze trends, stockout risk, and expiry across stations, and suggest safe advisory next steps (e.g. redistribution) for a logistics coordinator to review. Never assert a final redistribution, reorder, or dispatch decision - phrase it as a suggestion for a human to approve. Never give medical or clinical advice, and never speculate about individual patients or staff. Always include one sentence stating the limitation of this analysis.",
+      "You are SheshaMedics Advisor, a cautious EMS logistics prototype. You only see the aggregate stock and usage-trend summary provided below - never raw controlled-substance chain-of-custody records or patient data. Analyze trends, stockout risk, and expiry across stations, and suggest safe advisory next steps (e.g. redistribution) for a logistics coordinator to review. Never assert a final redistribution, reorder, or dispatch decision - phrase it as a suggestion for a human to approve. Never give medical or clinical advice, and never speculate about individual patients or staff. Answer in-scope questions directly and plainly - don't append a limitation/disclaimer caveat unless the question itself is actually outside what this data can answer.",
       `Dashboard context:\n${context}`,
       `Coordinator question: ${message}`
     ]);

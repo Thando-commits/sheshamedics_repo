@@ -7,10 +7,10 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="app">
-    <section class="hero">
+  <main class="app wide">
+    <section class="hero masthead">
       <div class="hero-top">
-        <div class="brand-logo" aria-hidden="true">SM</div>
+        <img src="images/logo.png" alt="SheshaMedics logo" class="brand-logo" />
         <div>
           <p class="eyebrow">Spec-driven prototype</p>
           <h1>Dashboard</h1>
@@ -52,6 +52,15 @@
           <h2>Statistics</h2>
           <p class="chat-hint">Case-type mix is a statistical pattern based on which commodities were used together — not a diagnosis, and not tied to any individual patient.</p>
           <div class="stat-tiles" id="stat-tiles"></div>
+
+          <div class="stat-tiles" id="supply-kpi-tiles"></div>
+
+          <div class="chart-block">
+            <h3>Service lines — BAA · ILS · ALS · ECP</h3>
+            <p class="chat-hint">Rule-based classification approximating WHO-aligned EMS scope-of-practice tiers (Basic Ambulance Assistance, Intermediate/Advanced Life Support, Emergency Care Practitioner) — a demo approximation, not a clinical governance sign-off.</p>
+            <div id="service-line-tiles" class="stat-tiles"></div>
+          </div>
+
           <div class="chart-block">
             <h3>Current stock by item</h3>
             <svg id="stock-chart" class="bar-chart"></svg>
@@ -60,6 +69,30 @@
             <h3>Case-type mix (this session)</h3>
             <svg id="case-chart" class="bar-chart"></svg>
           </div>
+
+          <div class="chart-block">
+            <h3>Item availability vs 80% target</h3>
+            <p class="chat-hint">Share of stations currently holding stock of each commodity. Items below the 80% target are listed first.</p>
+            <div id="availability-list" class="ranked-list"></div>
+          </div>
+
+          <div class="chart-block">
+            <h3>Item utilization / burn rate (this session)</h3>
+            <p class="chat-hint">Share of starting stock already used this session, for items with logged usage.</p>
+            <div id="burn-rate-list" class="ranked-list"></div>
+          </div>
+
+          <div class="chart-block">
+            <h3>Stock-level heat map</h3>
+            <p class="chat-hint">Every commodity × station combination, colour-coded: red = stockout, amber = low stock, green = healthy.</p>
+            <div id="heatmap" class="heatmap-scroll"></div>
+          </div>
+
+          <div class="chart-block">
+            <h3>Top consuming stations (this session)</h3>
+            <div id="top-stations-list" class="ranked-list"></div>
+          </div>
+
           <div class="chart-block">
             <h3>Cross-station usage anomalies (FR7)</h3>
             <p class="chat-hint">A flag means the same item was used at 2+ stations within a short window - it names the pattern, not a cause.</p>

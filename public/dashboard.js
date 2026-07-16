@@ -204,6 +204,126 @@ async function loadAnomalies() {
 
 loadAnomalies();
 
+function stockHealthClass(row) {
+  if (row.quantity <= 0) return "out";
+  if (row.lowStock) return "low";
+  return "healthy";
+}
+
+async function loadHeatmap() {
+  const [dashboardRes, stationsRes] = await Promise.all([fetch("/api/dashboard"), fetch("/api/stations")]);
+  const dashboardData = await dashboardRes.json();
+  const { stations } = await stationsRes.json();
+  const heatmap = document.getElementById("heatmap");
+
+  const byItem = new Map();
+  dashboardData.stock.forEach((row) => {
+    if (!byItem.has(row.itemName)) byItem.set(row.itemName, new Map());
+    byItem.get(row.itemName).set(row.station, row);
+  });
+  const items = [...byItem.keys()].sort((a, b) => a.localeCompare(b));
+
+  const headerCells = stations.map((s) => `<th>${s.replace(" Station", "")}</th>`).join("");
+  const bodyRows = items.map((itemName) => {
+    const stationMap = byItem.get(itemName);
+    const cells = stations.map((station) => {
+      const row = stationMap.get(station);
+      if (!row) return `<td class="heat-cell none">-</td>`;
+      return `<td class="heat-cell ${stockHealthClass(row)}" title="${itemName} @ ${station}: ${row.quantity} units">${row.quantity}</td>`;
+    }).join("");
+    return `<tr><th class="heat-row-label">${itemName}</th>${cells}</tr>`;
+  }).join("");
+
+  heatmap.innerHTML = `
+    <table class="heatmap-table">
+      <thead><tr><th class="heat-row-label"></th>${headerCells}</tr></thead>
+      <tbody>${bodyRows}</tbody>
+    </table>
+    <div class="heat-legend">
+      <span class="heat-legend-item"><span class="heat-swatch out"></span> Stockout</span>
+      <span class="heat-legend-item"><span class="heat-swatch low"></span> Low stock</span>
+      <span class="heat-legend-item"><span class="heat-swatch healthy"></span> Healthy</span>
+    </div>
+  `;
+}
+
+loadHeatmap();
+
+function renderRankedList(container, entries, formatValue, emptyText) {
+  if (!entries.length) {
+    container.innerHTML = `<p class="chat-hint">${emptyText}</p>`;
+    return;
+  }
+  container.innerHTML = entries.map(([label, value, extraClass]) => `
+    <div class="ranked-row">
+      <span class="ranked-label">${label}</span>
+      <span class="ranked-value ${extraClass || ""}">${formatValue(value)}</span>
+    </div>
+  `).join("");
+}
+
+async function loadSupplyMetrics() {
+  const response = await fetch("/api/supply-metrics");
+  const metrics = await response.json();
+
+  const itemsMeetingTarget = metrics.itemAvailability.filter((i) => i.meetsTarget).length;
+  const totalItems = metrics.itemAvailability.length;
+  const topBurn = metrics.burnRate[0];
+
+  document.getElementById("supply-kpi-tiles").innerHTML = `
+    <div class="stat-tile">
+      <span class="stat-value">${metrics.orderFillRatePct === null ? "-" : metrics.orderFillRatePct + "%"}</span>
+      <span class="stat-label">Order fill rate${metrics.fillRateSampleSize ? ` (${metrics.fillRateSampleSize} attempts)` : ""}</span>
+    </div>
+    <div class="stat-tile">
+      <span class="stat-value">${itemsMeetingTarget}/${totalItems}</span>
+      <span class="stat-label">Items meeting ${metrics.availabilityTargetPct}% availability target</span>
+    </div>
+    <div class="stat-tile">
+      <span class="stat-value">${topBurn ? topBurn.burnRatePct + "%" : "-"}</span>
+      <span class="stat-label">${topBurn ? `Highest burn rate — ${topBurn.itemName}` : "Highest burn rate (no usage yet)"}</span>
+    </div>
+  `;
+
+  document.getElementById("service-line-tiles").innerHTML = ["BAA", "ILS", "ALS", "ECP"].map((line) => {
+    const entry = metrics.serviceLineBreakdown[line] || { label: line, itemCount: 0, totalStock: 0 };
+    return `
+      <div class="stat-tile">
+        <span class="stat-value">${entry.itemCount}</span>
+        <span class="stat-label">${line} — ${entry.label} (${entry.totalStock} units on hand)</span>
+      </div>
+    `;
+  }).join("");
+
+  const belowTarget = metrics.itemAvailability.filter((i) => !i.meetsTarget);
+  const availabilityEntries = (belowTarget.length ? belowTarget : metrics.itemAvailability.slice(0, 10))
+    .map((i) => [i.itemName, i, i.meetsTarget ? "ok" : "warn"]);
+  renderRankedList(
+    document.getElementById("availability-list"),
+    availabilityEntries,
+    (i) => `${i.availabilityPct}% (${i.stationsWithStock}/${i.totalStations} stations)`,
+    "No availability data yet."
+  );
+
+  const burnEntries = metrics.burnRate.slice(0, 10).map((b) => [b.itemName, b, null]);
+  renderRankedList(
+    document.getElementById("burn-rate-list"),
+    burnEntries,
+    (b) => `${b.burnRatePct}% used (${b.used} of ${b.used + b.remaining})`,
+    "No usage logged yet this session."
+  );
+
+  const stationEntries = metrics.topConsumingStations.slice(0, 10).map((s) => [s.station, s.totalQuantity, null]);
+  renderRankedList(
+    document.getElementById("top-stations-list"),
+    stationEntries,
+    (v) => `${v} units used`,
+    "No usage logged yet this session."
+  );
+}
+
+loadSupplyMetrics();
+
 const analyzeButton = document.getElementById("analyze-cases");
 const caseAnalysisOutput = document.getElementById("case-analysis-output");
 
