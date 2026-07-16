@@ -19,48 +19,31 @@
       <p>Local-testing login. Not a production authentication system.</p>
     </section>
 
-    <form id="login-form">
+    <section id="face-login-view">
+      <div class="face-scan-frame">
+        <video id="face-video" autoplay muted playsinline></video>
+        <div class="face-scan-corners"></div>
+        <div class="face-scan-line hidden" id="face-scan-line"></div>
+      </div>
+      <p id="face-status" class="chat-hint face-status">Position your face in the frame, then press "Scan Face".</p>
+      <button type="button" id="face-scan-btn">Scan Face</button>
+      <button type="button" id="use-password-btn" class="secondary-btn">Use password instead</button>
+    </section>
+
+    <form id="login-form" class="hidden">
       <label>
         Username
-        <input id="username" type="text" autocomplete="username" required />
+        <input id="username" type="text" autocomplete="username" />
       </label>
       <label>
         Password
-        <input id="password" type="password" autocomplete="current-password" required />
+        <input id="password" type="password" autocomplete="current-password" />
       </label>
       <button type="submit">Log in</button>
+      <button type="button" id="use-face-btn" class="secondary-btn">Use Face ID instead</button>
     </form>
     <div id="login-error" class="explain-output hidden"></div>
   </main>
-  <script>
-    const form = document.getElementById("login-form");
-    const errorBox = document.getElementById("login-error");
-
-    form.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      errorBox.classList.add("hidden");
-
-      const username = document.getElementById("username").value;
-      const password = document.getElementById("password").value;
-
-      try {
-        const response = await fetch("/api/login", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ username, password })
-        });
-        if (response.ok) {
-          location.href = "/index.html";
-          return;
-        }
-        const data = await response.json();
-        errorBox.textContent = data.error || "Login failed.";
-        errorBox.classList.remove("hidden");
-      } catch (error) {
-        errorBox.textContent = "Network error while logging in.";
-        errorBox.classList.remove("hidden");
-      }
-    });
-  </script>
+  <script src="login.js"></script>
 </body>
 </html>

@@ -26,25 +26,49 @@
 
     <div class="tabs" role="tablist" aria-label="Dashboard views">
       <button type="button" class="tab-btn" role="tab" id="tab-stock" aria-selected="true" aria-controls="panel-stock" data-tab="stock">Stock</button>
+      <button type="button" class="tab-btn" role="tab" id="tab-ambulances" aria-selected="false" aria-controls="panel-ambulances" data-tab="ambulances">Ambulances</button>
       <button type="button" class="tab-btn" role="tab" id="tab-stats" aria-selected="false" aria-controls="panel-stats" data-tab="stats">Statistics</button>
       <button type="button" class="tab-btn" role="tab" id="tab-chat" aria-selected="false" aria-controls="panel-chat" data-tab="chat">Advisor Chat</button>
     </div>
 
     <div class="tab-panels">
       <div class="tab-panel is-active" id="panel-stock" role="tabpanel" aria-labelledby="tab-stock" data-panel="stock">
-        <table>
-          <thead>
-            <tr>
-              <th>Station</th>
-              <th>Item</th>
-              <th>Batch</th>
-              <th>Qty</th>
-              <th>Flags</th>
-              <th></th>
-            </tr>
-          </thead>
-          <tbody id="stock-body"></tbody>
-        </table>
+        <div class="paged-content" id="stock-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Station</th>
+                <th>Item</th>
+                <th>Batch</th>
+                <th>Qty</th>
+                <th>Flags</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="stock-body"></tbody>
+          </table>
+        </div>
+        <div id="stock-pagination" class="pagination"></div>
+      </div>
+
+      <div class="tab-panel" id="panel-ambulances" role="tabpanel" aria-labelledby="tab-ambulances" data-panel="ambulances" hidden>
+        <p class="chat-hint">Each ambulance carries its own randomized subset of commodities, tracked separately from its station's main store. Refill triggers at or below 25% of an item's starting/seeded quantity.</p>
+        <div class="paged-content" id="ambulance-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Station</th>
+                <th>Ambulance</th>
+                <th>Item</th>
+                <th>Qty</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="ambulance-body"></tbody>
+          </table>
+        </div>
+        <div id="ambulance-pagination" class="pagination"></div>
       </div>
 
       <div class="tab-panel" id="panel-stats" role="tabpanel" aria-labelledby="tab-stats" data-panel="stats" hidden>
@@ -85,7 +109,8 @@
           <div class="chart-block">
             <h3>Stock-level heat map</h3>
             <p class="chat-hint">Every commodity × station combination, colour-coded: red = stockout, amber = low stock, green = healthy.</p>
-            <div id="heatmap" class="heatmap-scroll"></div>
+            <div id="heatmap" class="heatmap-scroll paged-content"></div>
+            <div id="heatmap-pagination" class="pagination"></div>
           </div>
 
           <div class="chart-block">
@@ -117,6 +142,7 @@
           </div>
           <p class="chat-hint wa-hint">Ask about trends, stockout risk, or redistribution across stations. Advisory only, not a final decision - and it won't discuss patients or give medical advice.</p>
           <div id="chat-log" class="wa-log"></div>
+          <div id="chat-suggestions" class="wa-suggestions"></div>
           <form id="chat-form" class="wa-input-bar">
             <input id="chat-message" type="text" placeholder="Type a message" aria-label="Message" required />
             <button type="submit" class="wa-send-btn" aria-label="Send">➤</button>
@@ -125,6 +151,7 @@
       </div>
     </div>
   </main>
+  <script src="toast.js"></script>
   <script src="dashboard.js"></script>
 </body>
 </html>

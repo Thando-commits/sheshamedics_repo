@@ -25,9 +25,9 @@
     </nav>
     <form id="log-form">
       <label>
-        Station
-        <select id="station" required>
-          <option value="">Loading stations...</option>
+        Station / Ambulance
+        <select id="location" required>
+          <option value="">Loading locations...</option>
         </select>
       </label>
       <label>
@@ -36,6 +36,8 @@
           <option value="">Loading items...</option>
         </select>
       </label>
+      <button type="button" id="scan-qr-btn" class="secondary-btn">Scan commodity QR code</button>
+      <p id="scan-result" class="chat-hint hidden"></p>
       <label>
         Quantity used
         <input id="quantity" type="number" min="1" step="1" required />
@@ -57,7 +59,18 @@
       <button type="submit">Log usage</button>
     </form>
     <div id="result">Result appears here.</div>
+
+    <div id="qr-scan-modal" class="qr-scan-modal hidden">
+      <div class="qr-scan-box">
+        <video id="qr-scan-video" autoplay muted playsinline></video>
+        <canvas id="qr-scan-canvas" class="hidden"></canvas>
+        <p class="chat-hint">Point the camera at a commodity's QR code.</p>
+        <button type="button" id="qr-scan-cancel" class="secondary-btn">Cancel</button>
+      </div>
+    </div>
   </main>
+  <script src="toast.js"></script>
+  <script src="vendor/jsQR.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

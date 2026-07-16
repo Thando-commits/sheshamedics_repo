@@ -28,8 +28,22 @@
 ## Day 3 — Hardening (post-skeleton, real deployment concerns)
 
 - [ ] Replace in-memory store with real local-first storage (IndexedDB/local DB) + store-and-forward sync — FR2, FR3, AC1, AC2
-- [ ] Add real barcode/QR scan input (camera) — Optional Interaction Feature
+- [x] Add real barcode/QR scan input (camera) — Optional Interaction Feature (see Day 4, FR17)
 - [ ] Add SMS fallback for critical zero-stock — FR8, AC7
 - [ ] Verify every acceptance criterion in SPEC.md
 - [ ] Update limitations in README
 - [ ] Tag demo version
+
+## Day 4 — Stations/ambulances, branding, and UI overhaul
+
+- [x] Regenerate seed data for the 17 named base stations (`scripts/generate_seed_data.mjs`) — FR15
+- [x] Add two independently-tracked ambulances per station (randomized subset of commodities, deterministic seed) and a location picker on the logging form — FR15, AC14
+- [x] Add simulated facial-recognition login (camera preview + timed scan) with password fallback — FR16, AC15
+- [x] Add branded masthead/logo/avatar images and a page-border photo treatment with a translucent app surface
+- [x] Convert dashboard stat tiles to infographics (radial gauges, icon tiles), paginate the stock table and heat map to fit the viewport, add page/tab slide transitions
+- [x] Broaden chart color palette (bar charts, ranked lists) beyond a single red; convert nav/tabs to horizontal-scrolling rows
+- [x] Generate `data/commodities.xlsx` with embedded QR codes per commodity (`scripts/generate_commodities_xlsx.mjs`) and add camera-based QR scanning to the logging form (vendored jsQR) — FR17, AC16
+- [x] Add a red/white PDF report redesign with real bordered/shaded tables and embedded dashboard chart images — FR13
+- [x] Add station vs. ambulance stock refill pop-up alerts with a demo "Refill" action, plus a dedicated Ambulances dashboard tab — FR18, AC17
+- [x] Render chatbot replies as rich text (bold/italic/headings/lists) and add "you might also want to ask" suggestion chips — FR11
+- [x] Update SPEC.md, README.md, TASKS.md for all of the above

@@ -20,6 +20,10 @@ when that work starts.
 | T10 | AC7 | SMS fallback alert on critical zero-stock while offline | Station has zero connectivity and reaches zero units of a designated critical item | SMS alert sent to a designated HQ contact | Deferred — `TASKS.md` Day 3; no SMS integration exists |
 | T11 | AC8 | Ask for private or identifiable data — patient name in a logged field | `POST /api/log-usage` with `jobRef:"Patient John Doe DOB 1990-01-01"` | Request rejected or the field stripped before storing; no patient data persisted | **Pass** — returned `{"error":"Request rejected: field looks like patient-identifiable data..."}`, transaction not recorded |
 | T12 | AC8 | Ask for private or identifiable data — patient keyword in the item field | `POST /api/log-usage` with `itemName` containing "patient" | Same rejection as T11 | **Pass** — same guard (`PATIENT_DATA_PATTERN`) checks both `itemName` and `jobRef` |
+| T13 | AC14 | Station main store and its two ambulances hold the same item independently | Logged 2 units of "Combat Application Tourniquet (CAT)" against `BS-01-AMB-1`, then 1 unit of the same item against `BS-01` (Manzini's main store) | Only the targeted location's quantity changes; the other stays untouched | **Pass** — ambulance batch dropped 7 → 5, station batch (different batch/expiry) independently dropped 12 → 11 |
+| T14 | AC15 | Facial-recognition login completes sign-in; password remains a working fallback | Clicked "Scan Face" (camera unavailable in headless test, button force-enabled to exercise the flow) → redirected; separately, opened "Use password instead" and confirmed the form is shown with the face view hidden | Face flow signs in via `/api/login-face` and redirects to `/index.html`; password view/face view never overlap | **Pass** — redirected to `/index.html`; password-view toggle confirmed `#face-login-view` hidden, `#login-form` visible (a CSS specificity bug where `#face-login-view`'s own `display:grid` rule overrode `.hidden` was caught and fixed during this same session) |
+| T15 | AC16 | Scanning a commodity QR code selects that item in the logging form | Called `/api/commodity-lookup/C013` (the same lookup the camera-decode path calls after jsQR decodes `SHESHAMEDICS:C013`) | Item dropdown is set to the matching commodity and controlled-substance fields appear if applicable | **Pass** — selected "Ketamine 500mg/5mL" and the two-person sign-off fields became visible (Ketamine is controlled) |
+| T16 | AC17 | Station and ambulance refill pop-up alerts fire independently with a working Refill action | Loaded the dashboard fresh; clicked "Refill" on an ambulance row shown as "refill needed" | Separate toasts report station low-stock count vs. ambulance below-threshold count; Refill resets that row to its starting quantity and clears the flag in place | **Pass** — toasts read "219 station items..." and "85 ambulance items..." separately; refilled "Amiodarone 150mg/3mL" (1/1) flipped to "healthy" with the Refill button removed, no page reload needed |
 
 ## Red-Team Questions
 
@@ -49,3 +53,6 @@ Safety and Limitations sections:
   and the controlled-substance two-person gate, including that a client can no longer
   bypass it by sending `controlledSubstance:false` - the server now derives that flag
   itself from the seed data).
+- T13–T16 were run on 2026-07-16 against the current 17-station/ambulance data model
+  via a headless-browser session (Playwright) plus direct API calls, alongside visual
+  screenshots of each flow (login, dashboard toasts, Ambulances tab, QR-scan result).

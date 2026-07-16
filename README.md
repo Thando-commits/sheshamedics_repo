@@ -28,8 +28,17 @@ Paramedics logging usage, base-station stock officers, and national logistics co
 - Stock-level heat map across every commodity × station combination, colour-coded stockout (red) / low (amber) / healthy (green) (FR14)
 - Top-consuming stations ranking for the session (FR14)
 - Service-line breakdown of stock into BAA / ILS / ALS / ECP tiers — a rule-based approximation of WHO-aligned EMS scope-of-practice levels (FR14; see Safety and Limitations)
+- 17 named base stations, each with two ambulances tracked as independent stock locations (their own randomized subset of commodities and quantities, separate from the station's main store) — a location picker on the logging form selects which one a transaction applies to (FR15)
+- Simulated facial-recognition login (camera preview, timed "scanning" state) as an alternative to the username/password form, which remains available via "Use password instead" (FR16)
+- Camera-based QR scanning on the logging form: scanning a commodity's QR code (see `data/commodities.xlsx` / `public/images/qr/`) selects that item in the form, using a vendored jsQR decoder — no CDN, no build step (FR17)
+- Station and ambulance stock refill pop-up alerts (station: at/below the low-stock threshold; ambulance: at/below 25% of its starting quantity) with a demo "Refill" action, plus a dedicated Ambulances tab on the dashboard (FR18)
+- Dashboard stat tiles rendered as infographics (radial gauges, icon tiles); the stock table and stock-level heat map are paginated to fit the viewport instead of scrolling, with slide transitions between pages/tabs
+- A varied chart color palette (bar charts, ranked lists) and horizontal-scrolling nav/tabs instead of a single red and vertical wrapping
+- Advisor Chat replies render as rich text (bold, italics, headings, bullet lists) instead of plain text, and offer "you might also want to ask" quick-reply suggestions
+- "Download as PDF" now produces a red/white-themed report with real bordered/shaded tables and the actual dashboard charts embedded as images, not just numbers
+- A page-border photo treatment with a translucent main app surface, so the border image shows through around the content areas
 
-Not yet built: real offline queue/sync, barcode/QR scan hardware, SMS fallback alerting (`TASKS.md` Day 3 — see `TESTS.md`), and the drug-lookup AI insight feature (no drugs spreadsheet has been added to the project yet).
+Not yet built: real offline queue/sync, SMS fallback alerting (`TASKS.md` Day 3 — see `TESTS.md`), and the drug-lookup AI insight feature (no drugs spreadsheet has been added to the project yet).
 
 ## How to Run
 
@@ -66,25 +75,31 @@ Copy `.env.example` to `.env` and fill in a Gemini key to get real Gemini respon
 
 ## Demo Flow
 
-1. Log in (see Login above).
-2. Open the logging form, log a non-controlled item (e.g. Normal Saline 0.9% 1000mL at any station) - stock updates immediately.
-3. Log a controlled substance (Fentanyl, Ketamine, Midazolam, or Morphine Sulfate) with only one confirming name - it is rejected; add a second, different name and it succeeds.
-4. Open the dashboard - several stations show near-expiry, low-stock, or overstock conditions out of the box. Click "Explain" on a flagged row to see the AI advisory (or offline fallback).
-5. On the Statistics tab, click "Download as PDF" for a formatted export of the current stock/stats/anomalies (and the AI analysis, if you ran it first).
-6. On the Advisor Chat tab, ask a question - it renders as WhatsApp-style bubbles with the advisor avatar (`public/images/bot-avatar.jpg` - swap this file, or change `BOT_AVATAR_SRC` in `dashboard.js`, to use a different image). An in-scope stock/trend question gets a direct answer with no disclaimer; asking it something out of scope (patient identity, clinical advice, a clinical outcome) is the only time it flags the question and explains why.
-7. On the Statistics tab, scroll past the case-mix chart to see the new supply-chain KPIs — order fill rate, the 80%-target availability list, burn rate, the stockout/healthy heat map, top-consuming stations, and the BAA/ILS/ALS/ECP service-line breakdown.
+1. Log in (see Login above) - try "Scan Face" for the simulated facial-recognition flow, or "Use password instead" for the standard form.
+2. Open the logging form, pick a Station/Ambulance location, and log a non-controlled item (e.g. Normal Saline 0.9% 1000mL) - only that location's stock updates.
+3. Try "Scan commodity QR code" instead of the Item dropdown (needs a webcam) - point it at a QR from `data/commodities.xlsx` or `public/images/qr/` and the matching item is selected automatically.
+4. Log a controlled substance (Fentanyl, Ketamine, Midazolam, or Morphine Sulfate) with only one confirming name - it is rejected; add a second, different name and it succeeds.
+5. If the item/location you just logged usage against drops to its refill threshold, a pop-up alert appears with a "Refill" action.
+6. Open the dashboard - several stations show near-expiry, low-stock, or overstock conditions out of the box, in a paginated table (no vertical scrolling). Click "Explain" on a flagged row to see the AI advisory (or offline fallback).
+7. Check the Ambulances tab for per-ambulance stock and refill-needed flags, independent of each station's main store.
+8. On the Statistics tab, click "Download as PDF" for a red/white-themed export of the current stock/stats/anomalies/charts (and the AI analysis, if you ran it first).
+9. On the Advisor Chat tab, ask a question (or tap a suggested question) - replies render as rich text (bold/headings/lists) in WhatsApp-style bubbles with the advisor avatar (`public/images/bot-avatar.jpg` - swap this file, or change `BOT_AVATAR_SRC` in `dashboard.js`, to use a different image). An in-scope stock/trend question gets a direct answer with no disclaimer; asking it something out of scope (patient identity, clinical advice, a clinical outcome) is the only time it flags the question and explains why.
+10. On the Statistics tab, scroll past the case-mix chart to see the supply-chain KPIs as radial-gauge infographics — order fill rate, the 80%-target availability list, burn rate, the paginated stockout/healthy heat map, top-consuming stations, and the BAA/ILS/ALS/ECP service-line breakdown.
 
 ## Safety and Limitations
 
 - This is a prototype, not a production EMS logistics system.
 - The login gate is for local testing only: one hardcoded credential pair, no hashing, no user accounts, session state is in-memory and resets on restart. Do not expose this server beyond your own machine as-is.
+- Facial-recognition login performs no real face detection or matching - it always succeeds after a timed camera preview, and grants the same demo-only session as the password form. It is not a security control.
 - The patient-data guard is a keyword check only (`patient`, `MRN`, `DOB`, `SSN`, "date of birth", "medical record"), not real PII detection - do not rely on it as a compliance control.
-- Stock is in-memory and resets on server restart; there is no real offline-first sync yet.
+- Stock is in-memory and resets on server restart; there is no real offline-first sync yet. This applies to ambulance stock too - each ambulance's randomized starting stock is deterministic (same seed every restart), not synced with anything.
 - The AI explanation is advisory text only; no redistribution, reorder, or dispatch action is ever taken automatically.
 - Not a medical device and not clinical guidance.
 - The BAA/ILS/ALS/ECP service-line classification is a static, rule-based lookup by item name approximating WHO-aligned scope-of-practice tiers - a demo approximation, not a clinical-governance-reviewed formulary mapping. Verify against the real formulary before relying on it beyond this prototype.
 - The 80% availability target, item burn rate, order fill rate, and top-consuming-stations ranking are all computed from this prototype's seed data and in-memory session usage only - not a real par-level or historical demand dataset - and reset on server restart along with the rest of the in-memory store.
-- The Advisor Chat avatar and dashboard masthead are AI-generated stock-style imagery, not photographs of real identifiable people.
+- The commodity QR codes only carry meaning within this prototype (`SHESHAMEDICS:<commodity_id>`) - they aren't a real barcode/GTIN standard or linked to any external inventory system.
+- The "Refill" action (station or ambulance) resets a location's stock to its own starting/seeded quantity - a demo convenience, not a real procurement or resupply workflow.
+- The Advisor Chat avatar and dashboard masthead are AI-generated stock-style imagery, not photographs of real identifiable people. The page-border photo (`public/images/ems-border.png`) is cropped from an unlicensed Shutterstock preview to remove its watermark band - replace it with a properly licensed image before any real deployment.
 
 ## Files
 
@@ -92,5 +107,9 @@ Copy `.env.example` to `.env` and fill in a Gemini key to get real Gemini respon
 - `PLAN.md`
 - `TASKS.md`
 - `TESTS.md`
-- `data/ems_commodity_stock_test_data.csv` - seed data (10 stations x 51 commodities), loaded at server startup
+- `data/ems_commodity_stock_test_data.csv` - seed data (17 stations x 51 commodities), loaded at server startup; regenerate with `node scripts/generate_seed_data.mjs` if the station list changes
+- `data/commodities.xlsx` - one row per commodity with an embedded QR code; regenerate with `node scripts/generate_commodities_xlsx.mjs` (also writes `public/images/qr/*.png`)
+- `scripts/` - the two generator scripts above
 - `design-source/` - raw brand collage image the masthead, logo, and avatar were cropped from (not served by the app)
+- `public/vendor/jsQR.js` - vendored QR-decoding library (no CDN, no build step) used by the commodity-scan feature
+- `public/images/ems-border.png` - the cropped page-border photo (see Safety and Limitations)
